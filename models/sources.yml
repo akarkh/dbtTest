@@ -1,0 +1,9 @@
+version: 2
+
+sources:
+  - name: my_fabric_source  # A unique name for this group of source tables
+    database: DemoWarehouse    # The name of your Fabric Lakehouse
+    schema: Borrow         # The name of the schema where the table lives
+    tables:
+      - name: Employers  # The exact name of the table that already exists in Fabric
+        description: "This table contains raw transaction data loaded by our Fabric pipeline."
